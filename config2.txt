@@ -1,0 +1,21 @@
+# TEST ONLY — Fake credentials for scanner validation. No real values here.
+
+database:
+  host: db.vipmedicalgroup.com
+  port: 5432
+  name: patients_prod
+  user: svc_patient_sync
+  password: FAKE_PASSWORD_DO_NOT_USE
+
+api:
+  base_url: https://api.vipmedicalgroup.com/v1
+  token: sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+  timeout: 30
+
+integrations:
+  medwork:
+    url: https://api.medwork.io/sync
+    api_key: mw-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+  pain_clinic:
+    url: https://api.paintreatmentclinic.com/records
+    api_key: ptc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX

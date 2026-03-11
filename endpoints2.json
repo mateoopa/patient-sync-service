@@ -1,0 +1,26 @@
+{
+  "_comment": "TEST ONLY — Fake endpoints for scanner validation. No real values here.",
+  "services": {
+    "core": {
+      "base": "https://api.vipmedicalgroup.com/v1",
+      "patients": "https://api.vipmedicalgroup.com/v1/patients",
+      "records": "https://api.vipmedicalgroup.com/v1/records",
+      "auth": "https://auth.vipmedicalgroup.com/oauth/token"
+    },
+    "medwork": {
+      "base": "https://api.medwork.io",
+      "sync": "https://api.medwork.io/sync/patients",
+      "webhook": "https://api.medwork.io/webhooks/inbound"
+    },
+    "pain_clinic": {
+      "base": "https://api.paintreatmentclinic.com",
+      "records": "https://api.paintreatmentclinic.com/records",
+      "appointments": "https://api.paintreatmentclinic.com/appointments"
+    }
+  },
+  "credentials": {
+    "client_id": "patient-sync-service",
+    "client_secret": "FAKE_SECRET_DO_NOT_USE",
+    "domain": "vipmedicalgroup.com"
+  }
+}
